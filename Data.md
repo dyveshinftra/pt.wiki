@@ -1,2 +1,2 @@
-The following databases are currently supported:
+List of public databases:
 * [Pokémon Go](https://pogoapi.net/) (pending)
